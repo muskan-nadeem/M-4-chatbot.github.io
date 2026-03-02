@@ -1,0 +1,8 @@
+Q: what is ai
+A: AI stands for Artificial Intelligence.
+
+Q: what is python
+A: Python is a programming language.
+
+Q: who are you
+A: I am your chatbot.
